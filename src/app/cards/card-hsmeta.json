@@ -1,0 +1,13 @@
+{
+  "uid": "card-Propertyvisualisation",
+  "type": "card",
+  "config": {
+    "name": "Property Map Visualization",
+    "description": "Visualize property locations on Google Maps",
+    "location": "crm.record.tab",
+    "entrypoint": "/app/cards/NewCard.tsx",
+    "objectTypes": [
+      "p_property"
+    ]
+  }
+}

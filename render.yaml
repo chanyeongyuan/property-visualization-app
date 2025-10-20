@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: propertyuiextension
+    env: node
+    region: oregon
+    plan: free
+    buildCommand: cd oauth-server && npm install
+    startCommand: cd oauth-server && npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 10000
+      - key: CLIENT_ID
+        sync: false
+      - key: CLIENT_SECRET
+        sync: false
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: REDIRECT_URI
+        value: https://propertyuiextension.onrender.com/oauth-callback

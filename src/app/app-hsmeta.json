@@ -1,0 +1,38 @@
+{
+  "uid": "app-Propertyvisualisation",
+  "type": "app",
+  "config": {
+    "description": "Visualize property locations on an interactive Google Map directly within HubSpot property records.",
+    "name": "Property visualisation-Application",
+    "distribution": "marketplace",
+    "auth": {
+      "type": "oauth",
+      "redirectUrls": [
+        "http://localhost:3000"
+      ],
+      "requiredScopes": [
+        "oauth",
+        "crm.objects.custom.read"
+      ],
+      "optionalScopes": [],
+      "conditionallyRequiredScopes": []
+    },
+    "permittedUrls": {
+      "fetch": [
+        "https://api.hubapi.com",
+        "https://maps.googleapis.com"
+      ],
+      "iframe": [],
+      "img": [
+        "https://maps.googleapis.com",
+        "https://maps.gstatic.com"
+      ]
+    },
+    "support": {
+      "supportEmail": "support@propertyvisualization.com",
+      "documentationUrl": "https://github.com/your-username/property-visualization-docs",
+      "supportUrl": "https://github.com/your-username/property-visualization-app/issues",
+      "supportPhone": ""
+    }
+  }
+}
